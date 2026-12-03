@@ -2,6 +2,8 @@ import tailwindcss from "@tailwindcss/vite";
 import { defineNuxtConfig } from "nuxt/config";
 
 const BASE_URL = "https://jarmos.dev";
+const UMAMI_WEBSITE_ID: string | undefined = process.env.UMAMI_WEBSITE_ID;
+const UMAMI_HOST_URL: string | undefined = process.env.UMAMI_HOST_URL;
 
 export default defineNuxtConfig({
   $production: {
@@ -37,6 +39,16 @@ export default defineNuxtConfig({
           name: "theme-color",
         },
       ],
+      script:
+        UMAMI_WEBSITE_ID && UMAMI_HOST_URL
+          ? [
+              {
+                "data-website-id": UMAMI_WEBSITE_ID,
+                defer: true,
+                src: UMAMI_HOST_URL,
+              },
+            ]
+          : undefined,
       titleTemplate: "%s | jarmos.dev",
     },
   },
