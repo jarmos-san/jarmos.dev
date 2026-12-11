@@ -177,7 +177,12 @@
       <section
         class="grid grid-cols-1 gap-7 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:grid-cols-[1fr_15rem] lg:p-14"
       >
+        <!-- Table of contents -->
         <TableOfContents :links="toc" />
+
+        <!-- TODO: Add an ad component block here. -->
+
+        <!-- Blog post content -->
         <ContentRenderer
           :value="post"
           class="max-w-none min-w-0 text-[#ecf8ff] lg:order-first"

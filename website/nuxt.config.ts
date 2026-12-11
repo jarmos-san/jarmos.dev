@@ -9,8 +9,9 @@ export default defineNuxtConfig({
   $production: {
     scripts: {
       registry: {
-        cloudflareWebAnalytics: {
-          token: process.env.CLOUDFLARE_WEB_ANALYTICS_TOKEN ?? "",
+        googleAdsense: {
+          client: "pub-7415375501106784",
+          trigger: "onNuxtReady",
         },
       },
     },
