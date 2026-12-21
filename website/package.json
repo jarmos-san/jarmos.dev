@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@iconify-json/line-md": "^1.2.16",
-    "@iconify-json/material-symbols": "^1.2.102",
+    "@iconify-json/material-symbols": "^1.2.103",
     "@iconify-json/mdi": "^1.2.3",
     "@nuxt/devtools": "^4.3.0",
     "@nuxt/test-utils": "^4.5.0",
@@ -41,18 +41,18 @@
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/test-utils": "^2.6.0",
     "@vue/typescript": "^1.8.20",
-    "@vue/typescript-plugin": "^3.4.1",
+    "@vue/typescript-plugin": "^3.4.3",
     "@vueuse/core": "^15.1.0",
     "@vueuse/nuxt": "^15.1.0",
     "happy-dom": "^21.0.4",
     "nuxtseo-layer-devtools": "^6.0.3",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "typescript": "^6.0.3",
     "unlighthouse": "^0.20.0",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.1"
+    "vue-tsc": "^3.4.3"
   },
   "devEngines": {
     "runtime": {
