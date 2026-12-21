@@ -16,6 +16,10 @@ export default defineAppConfig({
       href: "/privacy-policy",
       label: "Privacy Policy",
     },
+    {
+      href: "/affiliate-disclosure",
+      label: "Affiliate Disclosure",
+    },
   ],
   navLinks: [
     { href: "/", label: "Home" },
