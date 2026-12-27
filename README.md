@@ -3,7 +3,7 @@
 ![GitHub repo size](https://img.shields.io/github/repo-size/Jarmos-san/personal-website?label=Repo%20Size&logo=github&style=flat-square)
 ![GitHub Sponsors](https://img.shields.io/github/sponsors/Jarmos-san?color=%23EA4AAA&label=Support%20the%20Project&logo=github%20sponsors&style=flat-square)
 ![GitHub](https://img.shields.io/github/license/Jarmos-san/personal-website?label=License&logo=github&style=flat-square)
-![Website](https://img.shields.io/website?down_color=Red&down_message=Offline&label=Website&logo=Vercel&style=flat-square&up_message=Online&url=https%3A%2F%2Fjarmos.vercel.app)
+![Website](https://img.shields.io/website?url=https%3A%2F%2Fjarmos.dev&up_message=online&up_color=green&down_message=offline&down_color=red&style=flat-square&logo=vercel&label=Website&link=https%3A%2F%2Fjarmos.dev)
 ![GitHub commit activity](https://img.shields.io/github/commit-activity/w/Jarmos-san/personal-website?label=Commit%20Frequency&logo=github&style=flat-square)
 ![Twitter Follow](https://img.shields.io/twitter/follow/Jarmosan?style=social)
 
