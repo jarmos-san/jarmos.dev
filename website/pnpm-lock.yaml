@@ -176,8 +176,8 @@ importers:
         specifier: ^3.17.1
         version: 3.17.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
       '@nuxt/icon':
-        specifier: 2.5.1
-        version: 2.5.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
+        specifier: 2.6.5
+        version: 2.6.5(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(nitropack@2.14.0(acorn@8.19.2)(bare-buffer@3.7.4)(better-sqlite3@13.2.0)(oxc-parser@0.163.0)(rolldown@1.5.1)(srvx@1.0.11)(supports-color@10.2.2)(vite@8.4.4))(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
       '@nuxt/image':
         specifier: 2.2.1
         version: 2.2.1(@nuxt/schema@4.7.1)(@types/node@26.6.12)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(unstorage@1.17.6(db0@0.3.4(better-sqlite3@13.2.0)))
@@ -232,7 +232,7 @@ importers:
         version: 4.5.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(@vue/test-utils@2.6.0(@vue/compiler-dom@3.5.48)(@vue/server-renderer@3.5.48)(vue@3.5.48(typescript@6.0.3)))(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(h3@2.1.2(crossws@0.4.17(srvx@1.0.11)))(happy-dom@21.0.4)(jiti@2.7.0)(mlly@1.8.2)(nuxt@4.7.1(d924c4adf8310cbf005f5cb959e013cb))(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)(vitest@5.1.2)(vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       '@unlighthouse/cli':
         specifier: ^0.20.0
-        version: 0.20.0(4a8f4b343c4557633a0023367b5da91d)
+        version: 0.20.0(a453cab6fee274127398d914468aec72)
       '@vitest/coverage-v8':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -274,7 +274,7 @@ importers:
         version: 6.0.3
       unlighthouse:
         specifier: ^0.20.0
-        version: 0.20.0(87c2b7a07ef8752c672b20fe1501db37)
+        version: 0.20.0(ba2898d155375999a467e2780ebce33f)
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@21.0.4)(vite@8.4.4)
@@ -1488,9 +1488,6 @@ packages:
         optional: true
       subset-font:
         optional: true
-
-  '@nuxt/icon@2.5.1':
-    resolution: {integrity: sha512-zBP72Po7BS+tXzoeDRA/Y9TTY77OIcNCyzfgXsOmep7zZShTEoe4p1WZBXce/9oJDK3YXmbYC3ILQ7XvqM4/XA==}
 
   '@nuxt/icon@2.6.5':
     resolution: {integrity: sha512-/cp86PHEe7WOn77N5hsIKVH+U5MrmNHjEXG/vmmcO91X6ar1SRRNFs7JQPnNv2JLhNpqyne4S+BRPd4c8libJg==}
@@ -9157,35 +9154,6 @@ snapshots:
       - vite
       - webpack
 
-  '@nuxt/icon@2.5.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))':
-    dependencies:
-      '@iconify/collections': 1.0.780
-      '@iconify/types': 2.0.0
-      '@iconify/utils': 3.1.8
-      '@iconify/vue': 5.0.6(vue@3.5.48(typescript@6.0.3))
-      '@nuxt/devtools-kit': 3.4.4(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)
-      '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))
-      consola: 3.4.2
-      local-pkg: 1.2.1
-      mlly: 1.8.2
-      ohash: 2.0.12
-      picomatch: 4.0.7
-      std-env: 4.3.0
-      tinyglobby: 0.2.17
-      ufo: 1.6.4
-    transitivePeerDependencies:
-      - '@nuxt/schema'
-      - confbox
-      - dotenv
-      - giget
-      - jiti
-      - magic-string
-      - oxc-parser
-      - rolldown
-      - unplugin
-      - vite
-      - vue
-
   '@nuxt/icon@2.6.5(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(nitropack@2.14.0(acorn@8.19.2)(bare-buffer@3.7.4)(better-sqlite3@13.2.0)(oxc-parser@0.163.0)(rolldown@1.5.1)(srvx@1.0.11)(supports-color@10.2.2)(vite@8.4.4))(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))':
     dependencies:
       '@iconify/collections': 1.0.780
@@ -9714,12 +9682,12 @@ snapshots:
       - unloader
       - webpack
 
-  '@nuxt/ui@4.12.2(2e99c863a7ac358bb574d1a8a4a17da7)':
+  '@nuxt/ui@4.12.2(686cb44fde03423512a46d783872cd49)':
     dependencies:
       '@floating-ui/dom': 1.8.1
       '@iconify/vue': 5.0.6(vue@3.5.48(typescript@6.0.3))
       '@nuxt/fonts': 0.14.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(db0@0.3.4(better-sqlite3@13.2.0))(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)
-      '@nuxt/icon': 2.5.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
+      '@nuxt/icon': 2.6.5(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(nitropack@2.14.0(acorn@8.19.2)(bare-buffer@3.7.4)(better-sqlite3@13.2.0)(oxc-parser@0.163.0)(rolldown@1.5.1)(srvx@1.0.11)(supports-color@10.2.2)(vite@8.4.4))(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))
       '@nuxt/schema': 4.7.1
       '@nuxtjs/color-mode': 4.2.0(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))
@@ -9827,6 +9795,8 @@ snapshots:
       - jiti
       - jwt-decode
       - lightningcss
+      - nitro
+      - nitropack
       - nprogress
       - oxc-parser
       - qrcode
@@ -11634,12 +11604,12 @@ snapshots:
       - rollup
       - unloader
 
-  '@unlighthouse/cli@0.20.0(4a8f4b343c4557633a0023367b5da91d)':
+  '@unlighthouse/cli@0.20.0(a453cab6fee274127398d914468aec72)':
     dependencies:
       '@lhci/utils': 0.16.1(rollup@4.71.1)(supports-color@10.2.2)
-      '@unlighthouse/client': 0.20.0(6dd17636f2f6196b298464d53863a754)
-      '@unlighthouse/core': 0.20.0(ad9d153cd60457f3f6d62c0786f115ca)
-      '@unlighthouse/server': 0.20.0(4a8f4b343c4557633a0023367b5da91d)
+      '@unlighthouse/client': 0.20.0(f74440c62afe7cd5a3ed1c8b942ac519)
+      '@unlighthouse/core': 0.20.0(8695d85a1251c98fc31e8e785b1510c4)
+      '@unlighthouse/server': 0.20.0(a453cab6fee274127398d914468aec72)
       cac: 7.1.1
       consola: 3.4.2
       defu: 6.1.7
@@ -11718,6 +11688,8 @@ snapshots:
       - lightningcss
       - magic-string
       - magicast
+      - nitro
+      - nitropack
       - nprogress
       - ocache
       - oxc-parser
@@ -11748,9 +11720,9 @@ snapshots:
       - yup
       - zod
 
-  '@unlighthouse/client@0.20.0(6dd17636f2f6196b298464d53863a754)':
+  '@unlighthouse/client@0.20.0(f74440c62afe7cd5a3ed1c8b942ac519)':
     dependencies:
-      '@nuxt/ui': 4.12.2(2e99c863a7ac358bb574d1a8a4a17da7)
+      '@nuxt/ui': 4.12.2(686cb44fde03423512a46d783872cd49)
       '@tailwindcss/vite': 4.3.5(vite@8.4.4)
       defu: 6.1.7
       fuse.js: 7.5.0
@@ -11823,6 +11795,8 @@ snapshots:
       - joi
       - jwt-decode
       - lightningcss
+      - nitro
+      - nitropack
       - nprogress
       - oxc-parser
       - qrcode
@@ -11845,11 +11819,11 @@ snapshots:
       - yup
       - zod
 
-  '@unlighthouse/core@0.20.0(ad9d153cd60457f3f6d62c0786f115ca)':
+  '@unlighthouse/core@0.20.0(8695d85a1251c98fc31e8e785b1510c4)':
     dependencies:
       '@clack/prompts': 1.9.0
       '@puppeteer/browsers': 3.3.3
-      '@unlighthouse/client': 0.20.0(6dd17636f2f6196b298464d53863a754)
+      '@unlighthouse/client': 0.20.0(f74440c62afe7cd5a3ed1c8b942ac519)
       c12: 3.3.4(magicast@0.5.5)
       chrome-launcher: 1.2.3(supports-color@10.2.2)
       consola: 3.4.2
@@ -11943,6 +11917,8 @@ snapshots:
       - lightningcss
       - magic-string
       - magicast
+      - nitro
+      - nitropack
       - nprogress
       - ocache
       - oxc-parser
@@ -11971,9 +11947,9 @@ snapshots:
       - yup
       - zod
 
-  '@unlighthouse/server@0.20.0(4a8f4b343c4557633a0023367b5da91d)':
+  '@unlighthouse/server@0.20.0(a453cab6fee274127398d914468aec72)':
     dependencies:
-      '@unlighthouse/core': 0.20.0(ad9d153cd60457f3f6d62c0786f115ca)
+      '@unlighthouse/core': 0.20.0(8695d85a1251c98fc31e8e785b1510c4)
       h3: 2.1.2(crossws@0.4.17(srvx@1.0.11))
       listhen: 1.10.1(srvx@1.0.11)
     transitivePeerDependencies:
@@ -12045,6 +12021,8 @@ snapshots:
       - lightningcss
       - magic-string
       - magicast
+      - nitro
+      - nitropack
       - nprogress
       - ocache
       - oxc-parser
@@ -16909,11 +16887,11 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  unlighthouse@0.20.0(87c2b7a07ef8752c672b20fe1501db37):
+  unlighthouse@0.20.0(ba2898d155375999a467e2780ebce33f):
     dependencies:
-      '@unlighthouse/cli': 0.20.0(4a8f4b343c4557633a0023367b5da91d)
-      '@unlighthouse/client': 0.20.0(6dd17636f2f6196b298464d53863a754)
-      '@unlighthouse/core': 0.20.0(ad9d153cd60457f3f6d62c0786f115ca)
+      '@unlighthouse/cli': 0.20.0(a453cab6fee274127398d914468aec72)
+      '@unlighthouse/client': 0.20.0(f74440c62afe7cd5a3ed1c8b942ac519)
+      '@unlighthouse/core': 0.20.0(8695d85a1251c98fc31e8e785b1510c4)
       c12: 3.3.4(magicast@0.5.5)
     optionalDependencies:
       puppeteer: 26.3.0
@@ -16989,6 +16967,8 @@ snapshots:
       - lightningcss
       - magic-string
       - magicast
+      - nitro
+      - nitropack
       - nprogress
       - ocache
       - oxc-parser
