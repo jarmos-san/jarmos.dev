@@ -173,8 +173,8 @@ importers:
         specifier: ^3.1.1
         version: 3.1.1(vue@3.5.48(typescript@6.0.3))
       '@nuxt/content':
-        specifier: ^3.17.0
-        version: 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
+        specifier: ^3.17.1
+        version: 3.17.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
       '@nuxt/icon':
         specifier: 2.5.1
         version: 2.5.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
@@ -232,7 +232,7 @@ importers:
         version: 4.5.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(@vue/test-utils@2.6.0(@vue/compiler-dom@3.5.48)(@vue/server-renderer@3.5.48)(vue@3.5.48(typescript@6.0.3)))(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(h3@2.1.2(crossws@0.4.17(srvx@1.0.11)))(happy-dom@21.0.4)(jiti@2.7.0)(mlly@1.8.2)(nuxt@4.7.1(d924c4adf8310cbf005f5cb959e013cb))(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)(vitest@5.1.2)(vue-router@5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)(vue@3.5.48(typescript@6.0.3)))(vue@3.5.48(typescript@6.0.3))
       '@unlighthouse/cli':
         specifier: ^0.20.0
-        version: 0.20.0(50a00cff6d5b5d89df41ab087c2ebfe8)
+        version: 0.20.0(4a8f4b343c4557633a0023367b5da91d)
       '@vitest/coverage-v8':
         specifier: ^5.1.2
         version: 5.1.2(vitest@5.1.2)
@@ -259,7 +259,7 @@ importers:
         version: runtime:26.15.1
       nuxtseo-layer-devtools:
         specifier: ^6.0.3
-        version: 6.0.3(9e8de70405fccd6f09a5bae06cdf69bf)
+        version: 6.0.3(6e381856069f72e14547ca8a6adf982b)
       oxfmt:
         specifier: ^0.83.0
         version: 0.83.0
@@ -274,7 +274,7 @@ importers:
         version: 6.0.3
       unlighthouse:
         specifier: ^0.20.0
-        version: 0.20.0(497b5364815ffdccd049193b917128b5)
+        version: 0.20.0(87c2b7a07ef8752c672b20fe1501db37)
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@opentelemetry/api@1.10.0)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2)(happy-dom@21.0.4)(vite@8.4.4)
@@ -1399,16 +1399,16 @@ packages:
       serve:
         optional: true
 
-  '@nuxt/content@3.17.0':
-    resolution: {integrity: sha512-6c6cvnfjEaFMxzFKQIO676UTsWG5Ta5u0ALI/uT2cC16z/JLutniLV/h2w+aboPriDNgG9MG3T3UF/IsROa0hQ==}
+  '@nuxt/content@3.17.1':
+    resolution: {integrity: sha512-1fUfg0z1nlhbtnWWGhOeT0zJJcXA4yibgLt3HxCfUHtTNCTAnZvmGBtEiZbp54OZoYiHjfT3yrzhstg0MR7XmQ==}
     engines: {node: '>= 20.19.0'}
     peerDependencies:
       '@electric-sql/pglite': '*'
       '@libsql/client': '*'
-      '@valibot/to-json-schema': ^1.5.0
+      '@valibot/to-json-schema': ^1.8.1
       better-sqlite3: ^12.5.0 || ^13.0.0
       sqlite3: '*'
-      valibot: ^1.2.0
+      valibot: ^1.6.0
     peerDependenciesMeta:
       '@electric-sql/pglite':
         optional: true
@@ -3367,8 +3367,8 @@ packages:
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
 
-  '@sqlite.org/sqlite-wasm@3.53.0-build1':
-    resolution: {integrity: sha512-PfWPWN2n+/37doa8oh2/oUXk4OOsRYZsxc1W1sDXIGb/Pu5Yrb+f2eyYpgQMGITVX7HVgxhs9P18Rc6I97ym/g==}
+  '@sqlite.org/sqlite-wasm@3.54.1-build1':
+    resolution: {integrity: sha512-foW427VBLJ3G87bsnvQTZCc9zYe0Fq1wH0pz1I6BlKLKXcArIAyTkHtq0iT2llmhcMQt9T/p6l5PpQQh+6O8uQ==}
     engines: {node: '>=22'}
 
   '@standard-schema/spec@1.1.0':
@@ -8840,23 +8840,23 @@ snapshots:
     transitivePeerDependencies:
       - vite
 
-  '@nuxt/content@3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)':
+  '@nuxt/content@3.17.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)':
     dependencies:
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))
       '@nuxtjs/mdc': 0.23.7(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(supports-color@10.2.2)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))
       '@shikijs/langs': 4.6.1
-      '@sqlite.org/sqlite-wasm': 3.53.0-build1
+      '@sqlite.org/sqlite-wasm': 3.54.1-build1
       '@standard-schema/spec': 1.1.0
       '@webcontainer/env': 1.1.1
       c12: 3.3.4(magicast@0.5.5)
-      chokidar: 5.0.0
+      chokidar: 6.0.1
       consola: 3.4.2
       db0: 0.4.2
       defu: 6.1.7
       destr: 2.0.5
       git-url-parse: 16.1.1
       h3: 1.15.11
-      hookable: 5.5.3
+      hookable: 6.1.2
       isomorphic-git: 1.45.14
       jiti: 2.7.0
       json-schema-to-typescript-lite: 15.0.0
@@ -9714,7 +9714,7 @@ snapshots:
       - unloader
       - webpack
 
-  '@nuxt/ui@4.12.2(4219d6aa180f3970b1527c6e11afc40c)':
+  '@nuxt/ui@4.12.2(2e99c863a7ac358bb574d1a8a4a17da7)':
     dependencies:
       '@floating-ui/dom': 1.8.1
       '@iconify/vue': 5.0.6(vue@3.5.48(typescript@6.0.3))
@@ -9783,7 +9783,7 @@ snapshots:
     optionalDependencies:
       '@internationalized/date': 3.12.4
       '@internationalized/number': 3.6.10
-      '@nuxt/content': 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
+      '@nuxt/content': 3.17.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
       valibot: 1.6.0(typescript@6.0.3)
       vue-router: 5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
       zod: 3.25.76
@@ -9843,7 +9843,7 @@ snapshots:
       - vue
       - webpack
 
-  '@nuxt/ui@4.13.3(a07724b787bb54bbf69d9f54c9cf6b50)':
+  '@nuxt/ui@4.13.3(9164acc38b8ecbe81f24b654cf6cd9fe)':
     dependencies:
       '@floating-ui/dom': 1.8.1
       '@iconify/vue': 5.0.6(vue@3.5.48(typescript@6.0.3))
@@ -9912,7 +9912,7 @@ snapshots:
     optionalDependencies:
       '@internationalized/date': 3.12.4
       '@internationalized/number': 3.6.10
-      '@nuxt/content': 3.17.0(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
+      '@nuxt/content': 3.17.1(@nuxt/schema@4.7.1)(@oxc-project/types@0.163.0)(better-sqlite3@13.2.0)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.2)(magic-string@1.5.1)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(rollup@4.71.1)(supports-color@10.2.2)(valibot@1.6.0(typescript@6.0.3))(vite@8.4.4)
       valibot: 1.6.0(typescript@6.0.3)
       vue-router: 5.7.6(@vue/compiler-sfc@3.5.48)(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)(vue@3.5.48(typescript@6.0.3))
       zod: 3.25.76
@@ -11156,7 +11156,7 @@ snapshots:
 
   '@speed-highlight/core@1.2.24': {}
 
-  '@sqlite.org/sqlite-wasm@3.53.0-build1': {}
+  '@sqlite.org/sqlite-wasm@3.54.1-build1': {}
 
   '@standard-schema/spec@1.1.0': {}
 
@@ -11634,12 +11634,12 @@ snapshots:
       - rollup
       - unloader
 
-  '@unlighthouse/cli@0.20.0(50a00cff6d5b5d89df41ab087c2ebfe8)':
+  '@unlighthouse/cli@0.20.0(4a8f4b343c4557633a0023367b5da91d)':
     dependencies:
       '@lhci/utils': 0.16.1(rollup@4.71.1)(supports-color@10.2.2)
-      '@unlighthouse/client': 0.20.0(009945f36624ec0735c40cb0ed19f995)
-      '@unlighthouse/core': 0.20.0(42048a0c9f1f4568004f1cfd6b8a7603)
-      '@unlighthouse/server': 0.20.0(50a00cff6d5b5d89df41ab087c2ebfe8)
+      '@unlighthouse/client': 0.20.0(6dd17636f2f6196b298464d53863a754)
+      '@unlighthouse/core': 0.20.0(ad9d153cd60457f3f6d62c0786f115ca)
+      '@unlighthouse/server': 0.20.0(4a8f4b343c4557633a0023367b5da91d)
       cac: 7.1.1
       consola: 3.4.2
       defu: 6.1.7
@@ -11748,9 +11748,9 @@ snapshots:
       - yup
       - zod
 
-  '@unlighthouse/client@0.20.0(009945f36624ec0735c40cb0ed19f995)':
+  '@unlighthouse/client@0.20.0(6dd17636f2f6196b298464d53863a754)':
     dependencies:
-      '@nuxt/ui': 4.12.2(4219d6aa180f3970b1527c6e11afc40c)
+      '@nuxt/ui': 4.12.2(2e99c863a7ac358bb574d1a8a4a17da7)
       '@tailwindcss/vite': 4.3.5(vite@8.4.4)
       defu: 6.1.7
       fuse.js: 7.5.0
@@ -11845,11 +11845,11 @@ snapshots:
       - yup
       - zod
 
-  '@unlighthouse/core@0.20.0(42048a0c9f1f4568004f1cfd6b8a7603)':
+  '@unlighthouse/core@0.20.0(ad9d153cd60457f3f6d62c0786f115ca)':
     dependencies:
       '@clack/prompts': 1.9.0
       '@puppeteer/browsers': 3.3.3
-      '@unlighthouse/client': 0.20.0(009945f36624ec0735c40cb0ed19f995)
+      '@unlighthouse/client': 0.20.0(6dd17636f2f6196b298464d53863a754)
       c12: 3.3.4(magicast@0.5.5)
       chrome-launcher: 1.2.3(supports-color@10.2.2)
       consola: 3.4.2
@@ -11971,9 +11971,9 @@ snapshots:
       - yup
       - zod
 
-  '@unlighthouse/server@0.20.0(50a00cff6d5b5d89df41ab087c2ebfe8)':
+  '@unlighthouse/server@0.20.0(4a8f4b343c4557633a0023367b5da91d)':
     dependencies:
-      '@unlighthouse/core': 0.20.0(42048a0c9f1f4568004f1cfd6b8a7603)
+      '@unlighthouse/core': 0.20.0(ad9d153cd60457f3f6d62c0786f115ca)
       h3: 2.1.2(crossws@0.4.17(srvx@1.0.11))
       listhen: 1.10.1(srvx@1.0.11)
     transitivePeerDependencies:
@@ -15299,12 +15299,12 @@ snapshots:
       - xml2js
       - yaml
 
-  nuxtseo-layer-devtools@6.0.3(9e8de70405fccd6f09a5bae06cdf69bf):
+  nuxtseo-layer-devtools@6.0.3(6e381856069f72e14547ca8a6adf982b):
     dependencies:
       '@iconify-json/carbon': 1.2.30
       '@nuxt/devtools-kit': 4.3.0(@nuxt/kit@4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4)))(nitropack@2.14.0(acorn@8.19.2)(bare-buffer@3.7.4)(better-sqlite3@13.2.0)(oxc-parser@0.163.0)(rolldown@1.5.1)(srvx@1.0.11)(supports-color@10.2.2)(vite@8.4.4))(vite@8.4.4)
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.2)(jiti@2.7.0)(magic-string@1.5.1)(mlly@1.8.2)(oxc-parser@0.163.0)(rolldown@1.5.1)(unplugin@3.8.0(esbuild@0.28.2)(rolldown@1.5.1)(rollup@4.71.1)(vite@8.4.4))
-      '@nuxt/ui': 4.13.3(a07724b787bb54bbf69d9f54c9cf6b50)
+      '@nuxt/ui': 4.13.3(9164acc38b8ecbe81f24b654cf6cd9fe)
       '@shikijs/langs': 4.6.1
       '@shikijs/themes': 4.6.1
       '@vueuse/core': 15.1.0(vue@3.5.48(typescript@6.0.3))
@@ -16909,11 +16909,11 @@ snapshots:
       unist-util-is: 6.0.1
       unist-util-visit-parents: 6.1.0
 
-  unlighthouse@0.20.0(497b5364815ffdccd049193b917128b5):
+  unlighthouse@0.20.0(87c2b7a07ef8752c672b20fe1501db37):
     dependencies:
-      '@unlighthouse/cli': 0.20.0(50a00cff6d5b5d89df41ab087c2ebfe8)
-      '@unlighthouse/client': 0.20.0(009945f36624ec0735c40cb0ed19f995)
-      '@unlighthouse/core': 0.20.0(42048a0c9f1f4568004f1cfd6b8a7603)
+      '@unlighthouse/cli': 0.20.0(4a8f4b343c4557633a0023367b5da91d)
+      '@unlighthouse/client': 0.20.0(6dd17636f2f6196b298464d53863a754)
+      '@unlighthouse/core': 0.20.0(ad9d153cd60457f3f6d62c0786f115ca)
       c12: 3.3.4(magicast@0.5.5)
     optionalDependencies:
       puppeteer: 26.3.0
