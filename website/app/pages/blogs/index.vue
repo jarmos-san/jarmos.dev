@@ -40,6 +40,7 @@
         "description",
         "coverImage",
         "status",
+        "readingTime",
       )
       .where("status", "=", "published")
       .all(),
@@ -113,7 +114,11 @@
             </p>
           </NuxtLink>
 
-          <!-- TODO: Implement reading time -->
+          <!-- Reading time -->
+          <span class="font-mono text-sm text-white/60">
+            {{ post.readingTime }}
+            {{ post.readingTime === 1 ? "min" : "mins" }}
+          </span>
         </section>
 
         <!-- Render separator only between blogposts -->

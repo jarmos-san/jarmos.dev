@@ -68,6 +68,23 @@ export default defineNuxtConfig({
   devtools: {
     enabled: true,
   },
+  hooks: {
+    "content:file:afterParse"(ctx) {
+      const { file, content } = ctx;
+
+      if (!file.id.endsWith(".md")) {
+        return;
+      }
+
+      const one = 1;
+      const wordPerMinute = 200;
+      const text = typeof file.body === "string" ? file.body : "";
+      // oxlint-disable eslint/require-unicode-regexp
+      const wordCount = text.trim().split(/\s+/).filter(Boolean).length;
+
+      content.readingTime = Math.max(one, Math.ceil(wordCount / wordPerMinute));
+    },
+  },
   llms: {
     description: "Somraj Saha's digital garden and personal website.",
     domain: BASE_URL,
