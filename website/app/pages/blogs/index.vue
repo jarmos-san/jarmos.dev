@@ -1,4 +1,6 @@
 <script lang="ts" setup>
+  import { Separator } from "reka-ui";
+
   import {
     queryCollection,
     useAsyncData,
@@ -10,11 +12,8 @@
 
   const details = {
     description:
-      "A collection of articles covering software engineering, open-source contributions, " +
-      "and product development — from architecture decisions to the day-to-day realities of " +
-      "building and scaling. Written for developers, founders, and anyone curious about how " +
-      "software gets made.",
-    tagline: "blogging",
+      "Writing on software, technology, and things I find interesting (especially " +
+      "economics and finance).",
     title: "Blog",
   };
 
@@ -59,15 +58,17 @@
   <article class="mt-8 mb-12 px-5 md:px-16 lg:px-28 xl:px-56">
     <!-- Blog header -->
     <section
-      class="mb-6 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:p-14"
+      :class="[
+        'mb-6 rounded-sm border border-white/10 bg-white/5 p-8 backdrop-blur-md',
+        'md:p-12 lg:p-14',
+      ]"
     >
-      <span
-        class="mb-5 inline-block rounded-full border border-green-400/20 bg-green-400/10 px-3 py-1.5 text-xs font-semibold tracking-wider text-green-400"
-      >
-        {{ details.tagline.toLocaleUpperCase() }}
-      </span>
       <h1
-        class="mb-4 bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl leading-tight font-bold text-transparent [text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl lg:text-5xl"
+        :class="[
+          'mb-4 bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl',
+          'leading-tight font-bold text-transparent',
+          '[text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl lg:text-5xl',
+        ]"
       >
         {{ details.title }}
       </h1>
@@ -79,10 +80,49 @@
     </section>
 
     <!-- List of blogs -->
-    <ul class="grid grid-cols-1 gap-6 lg:grid-cols-2">
-      <li v-for="(post, index) in posts" :key="index">
-        <BlogPostCard :post="post" />
-      </li>
-    </ul>
+    <section class="rounded-sm border border-white/10 bg-white/5 p-4">
+      <template v-for="(post, index) in posts" :key="post.path">
+        <section
+          class="grid grid-cols-[120px_minmax(0,1fr)_auto] gap-6 text-white"
+        >
+          <!-- Publication date -->
+          <time
+            :datetime="post.timestamps.publishedOn"
+            class="font-mono text-sm text-white/60"
+          >
+            {{
+              new Date(post.timestamps.publishedOn).toLocaleDateString(
+                "en-GB",
+                {
+                  month: "short",
+                  day: "numeric",
+                  year: "numeric",
+                },
+              )
+            }}
+          </time>
+
+          <!-- Post details -->
+          <NuxtLink :to="post.path" class="group flex min-w-0 flex-col gap-2">
+            <h2 class="font-semibold group-hover:text-green-200">
+              {{ post.title }}
+            </h2>
+
+            <p class="max-w-2xl text-white/60">
+              {{ post.description }}
+            </p>
+          </NuxtLink>
+
+          <!-- TODO: Implement reading time -->
+        </section>
+
+        <!-- Render separator only between blogposts -->
+        <Separator
+          v-if="posts !== undefined && index !== posts.length - 1"
+          decorative
+          class="my-6 h-px w-full bg-white/10"
+        />
+      </template>
+    </section>
   </article>
 </template>
