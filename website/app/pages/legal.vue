@@ -141,7 +141,7 @@
 <p>
   You may reuse, modify, and distribute the content and source code published
   on this website in accordance with their respective licences, as explained
-  in the <a href="/distribution-rights">Distribution Rights</a> policy.
+  in the <a href="#distribution-rights">Distribution Rights</a> policy.
   You must not use this website for unlawful activities, infringe upon
   the rights of others, or attempt to disrupt its availability or security.
 </p>
