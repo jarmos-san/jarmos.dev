@@ -35,7 +35,7 @@
     config.projects.slice(PROJECTS_INDICES.min, PROJECTS_INDICES.max),
   );
 
-  const LIMIT = 4;
+  const LIMIT = 3;
 
   const { data } = await useAsyncData("featured-posts", () =>
     queryCollection("content")
@@ -88,55 +88,14 @@
 
     <!-- Featured blogposts section -->
     <section class="mt-12 px-5 md:mt-16 md:px-16 lg:px-28 xl:px-56">
-      <h2 class="mb-2 text-3xl font-bold text-white">Featured Blogposts</h2>
+      <h2 class="mb-2 text-3xl font-bold text-white">Latest Blog</h2>
 
       <p class="mb-8 max-w-2xl text-base text-white/60">
         Thoughts on software engineering, open-source, and building products —
         distilled from real projects and hard-won lessons.
       </p>
 
-      <section class="rounded-sm border border-white/10 bg-white/5 p-4">
-        <template v-for="(post, idx) in posts" :key="idx">
-          <div
-            class="grid grid-cols-[120px_minmax(0,1fr)_auto] gap-6 text-white"
-          >
-            <time
-              :datetime="post.timestamps.publishedOn"
-              class="font-mono text-sm text-white/60"
-            >
-              {{
-                new Date(post.timestamps.publishedOn).toLocaleDateString(
-                  "en-GB",
-                  {
-                    month: "short",
-                    day: "numeric",
-                    year: "numeric",
-                  },
-                )
-              }}
-            </time>
-
-            <NuxtLink :to="post.path" class="group flex min-w-0 flex-col gap-2">
-              <h2 class="font-semibold group-hover:text-green-200">
-                {{ post.title }}
-              </h2>
-
-              <p class="max-w-2xl text-white/60">{{ post.description }}</p>
-            </NuxtLink>
-
-            <span class="font-mono text-sm text-white/60">
-              {{ post.readingTime }}
-              {{ post.readingTime === 1 ? "min" : "mins" }}
-            </span>
-
-            <Separator
-              v-if="posts !== undefined && idx !== posts.length - 1"
-              decorative
-              class="my-6 h-px w-full bg-white/10"
-            />
-          </div>
-        </template>
-      </section>
+      <BlogPostList :posts="posts" />
     </section>
     <CTA />
   </article>
