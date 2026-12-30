@@ -1,6 +1,8 @@
 <script lang="ts" setup>
   import { Separator } from "reka-ui";
 
+  import { useRoute } from "#imports";
+
   interface Props {
     href: string;
     title: string;
@@ -14,6 +16,8 @@
     description,
     ctaLabel = "Check it out",
   } = defineProps<Props>();
+
+  const route = useRoute();
 </script>
 
 <template>
@@ -75,6 +79,9 @@
           :href="href"
           target="_blank"
           rel="sponsored nofollow noopener noreferrer"
+          data-umami-event="Affiliate Link Click"
+          :data-umami-event-product="title"
+          :data-umami-event-page="route.path"
           :class="[
             'inline-flex shrink-0 items-center justify-center gap-2 rounded-lg border',
             'border-green-300/30 bg-green-300/10 px-5 py-2.5 text-sm font-semibold',
