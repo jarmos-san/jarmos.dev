@@ -115,12 +115,18 @@
     <template v-if="post">
       <!-- Hero card -->
       <section
-        class="mb-6 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:p-14"
+        :class="[
+          'mb-6 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md',
+          'md:p-12 lg:p-14',
+        ]"
       >
         <!-- Timestamps (published on & updated on) -->
         <div
           v-if="post.timestamps.publishedOn"
-          class="mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem] font-medium tracking-wider"
+          :class="[
+            'mb-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.6875rem]',
+            'font-medium tracking-wider',
+          ]"
         >
           <span class="inline-flex items-center gap-1.5 text-[#7ab6d9]">
             <Icon
@@ -153,7 +159,11 @@
 
         <!-- Title -->
         <h1
-          class="mb-4 bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl leading-tight font-bold text-transparent [text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl lg:text-5xl"
+          :class="[
+            'mb-4 bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl',
+            'leading-tight font-bold text-transparent',
+            '[text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl lg:text-5xl',
+          ]"
         >
           {{ post.title }}
         </h1>
@@ -175,7 +185,10 @@
 
       <!-- Blog content -->
       <section
-        class="grid grid-cols-1 gap-7 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:grid-cols-[1fr_15rem] lg:p-14"
+        :class="[
+          'grid grid-cols-1 gap-7 rounded-2xl border border-white/10 bg-white/5 p-8',
+          'backdrop-blur-md md:p-12 lg:grid-cols-[1fr_15rem] lg:p-14',
+        ]"
       >
         <!-- Table of contents -->
         <TableOfContents :links="toc" />
@@ -189,9 +202,23 @@
         />
       </section>
 
+      <!-- Affiliate link -->
+      <AffiliateLink
+        href="https://example.com/terraform-course"
+        title="Learn Terraform: From Beginner to Advanced"
+        :description="
+          'Learn how to provision, manage, and automate cloud infrastructure ' +
+          'using Terraform through practical, hands-on projects.'
+        "
+        cta-label="Explore the course"
+      />
+
       <!-- Comments section -->
       <section
-        class="mt-8 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:p-12"
+        :class="[
+          'mt-8 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md',
+          'md:p-12 lg:p-12',
+        ]"
       >
         <Giscus
           id="comments"
@@ -231,10 +258,17 @@
     <!-- Fallback: post not found -->
     <template v-else>
       <section
-        class="rounded-2xl border border-white/10 bg-white/5 p-8 text-center backdrop-blur-md md:p-12 lg:p-14"
+        :class="[
+          'rounded-2xl border border-white/10 bg-white/5 p-8 text-center',
+          'backdrop-blur-md md:p-12 lg:p-14',
+        ]"
       >
         <h1
-          class="bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl leading-tight font-bold text-transparent [text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl"
+          :class="[
+            'bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl',
+            'leading-tight font-bold text-transparent',
+            '[text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl',
+          ]"
         >
           Post not found
         </h1>
@@ -243,7 +277,11 @@
         </p>
         <NuxtLink
           to="/blogs"
-          class="mt-6 inline-flex items-center gap-1.5 rounded-lg border border-green-300/20 bg-green-300/10 px-4 py-2 text-sm font-medium text-green-300 transition-all duration-200 hover:border-green-300/30 hover:bg-green-300/20"
+          :class="[
+            'mt-6 inline-flex items-center gap-1.5 rounded-lg border border-green-300/20',
+            'bg-green-300/10 px-4 py-2 text-sm font-medium text-green-300 transition-all',
+            'duration-200 hover:border-green-300/30 hover:bg-green-300/20',
+          ]"
         >
           Back to Blog
           <Icon name="material-symbols:arrow-outward" size="1rem" />

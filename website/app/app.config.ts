@@ -3,20 +3,6 @@ export default defineAppConfig({
     cssLayer: "base",
     mode: "css",
   },
-  legalLinks: [
-    {
-      href: "/terms-and-conditions",
-      label: "Terms and Conditions",
-    },
-    {
-      href: "/distribution-rights",
-      label: "Distribution Rights",
-    },
-    {
-      href: "/privacy-policy",
-      label: "Privacy Policy",
-    },
-  ],
   navLinks: [
     { href: "/", label: "Home" },
     { href: "/about-me", label: "About Me" },

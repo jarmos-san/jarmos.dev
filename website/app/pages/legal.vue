@@ -141,7 +141,7 @@
 <p>
   You may reuse, modify, and distribute the content and source code published
   on this website in accordance with their respective licences, as explained
-  in the <a href="/distribution-rights">Distribution Rights</a> policy.
+  in the <a href="#distribution-rights">Distribution Rights</a> policy.
   You must not use this website for unlawful activities, infringe upon
   the rights of others, or attempt to disrupt its availability or security.
 </p>
@@ -166,6 +166,39 @@
 </p>
 `;
 
+  // The legal documentation required by affiliate partners to use their links.
+  const affiliateMarketing = `
+<p>
+  This blog may contain affiliate links to products and services. If you purchase
+  something through these links, I may earn a commission at no additional cost to
+  you. These commissions help support the maintenance and development of this
+  website.
+</p>
+
+<p>
+  Affiliate links do not influence my opinions, recommendations, or editorial
+  content. I aim to provide honest, independent, and objective information based
+  on my own research, experience, and assessment. I only recommend products and
+  services that I believe may be useful to readers.
+</p>
+
+<p>
+  Some links on this website may be affiliate links, and I make reasonable efforts
+  to identify them clearly. However, you should independently evaluate any
+  product or service before making a purchase. Any transaction, including
+  pricing, refunds, warranties, and customer support, is subject to the respective
+  third-party provider's terms and conditions.
+</p>
+
+<p>
+  This disclosure is provided in accordance with applicable advertising and
+  consumer protection requirements, including relevant guidelines issued by the
+  Advertising Standards Council of India (ASCI). If you have questions about this
+  disclosure, please contact me through the
+  <a href="/contact-me">contact page</a>.
+</p>
+`;
+
   // Registers the legal documents displayed on the page.
   // Each entry maps a navigation anchor to its corresponding content.
   const docs: Anchor[] = [
@@ -183,6 +216,11 @@
       content: termsAndConditions,
       href: "terms-and-conditions",
       label: "Terms & Conditions",
+    },
+    {
+      content: affiliateMarketing,
+      href: "affiliate-marketing",
+      label: "Affiliate Marketing",
     },
   ];
 </script>
