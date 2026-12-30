@@ -84,27 +84,16 @@
     <section class="rounded-sm border border-white/10 bg-white/5 p-4">
       <template v-for="(post, index) in posts" :key="post.path">
         <section
-          class="grid grid-cols-[120px_minmax(0,1fr)_auto] gap-6 text-white"
+          :class="[
+            'flex flex-col gap-2 text-white md:grid',
+            'md:grid-cols-[120px_minmax(0,1fr)_auto] md:gap-6',
+          ]"
         >
-          <!-- Publication date -->
-          <time
-            :datetime="post.timestamps.publishedOn"
-            class="font-mono text-sm text-white/60"
-          >
-            {{
-              new Date(post.timestamps.publishedOn).toLocaleDateString(
-                "en-GB",
-                {
-                  month: "short",
-                  day: "numeric",
-                  year: "numeric",
-                },
-              )
-            }}
-          </time>
-
           <!-- Post details -->
-          <NuxtLink :to="post.path" class="group flex min-w-0 flex-col gap-2">
+          <NuxtLink
+            :to="post.path"
+            class="group flex min-w-0 flex-col gap-1 md:col-start-2 md:row-start-1"
+          >
             <h2 class="font-semibold group-hover:text-green-200">
               {{ post.title }}
             </h2>
@@ -114,11 +103,34 @@
             </p>
           </NuxtLink>
 
-          <!-- Reading time -->
-          <span class="font-mono text-sm text-white/60">
-            {{ post.readingTime }}
-            {{ post.readingTime === 1 ? "min" : "mins" }}
-          </span>
+          <!-- Post metadata -->
+          <div
+            :class="[
+              'flex items-center justify-between font-mono text-sm text-white/60',
+              'md:contents',
+            ]"
+          >
+            <time
+              :datetime="post.timestamps.publishedOn"
+              class="md:col-start-1 md:row-start-1"
+            >
+              {{
+                new Date(post.timestamps.publishedOn).toLocaleDateString(
+                  "en-GB",
+                  {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  },
+                )
+              }}
+            </time>
+
+            <span class="md:col-start-3 md:row-start-1 md:justify-self-end">
+              {{ post.readingTime }}
+              {{ post.readingTime === 1 ? "min" : "mins" }}
+            </span>
+          </div>
         </section>
 
         <!-- Render separator only between blogposts -->
