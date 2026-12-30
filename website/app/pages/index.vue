@@ -39,7 +39,14 @@
 
   const { data } = await useAsyncData("featured-posts", () =>
     queryCollection("content")
-      .select("path", "title", "timestamps", "description", "coverImage")
+      .select(
+        "path",
+        "title",
+        "timestamps",
+        "description",
+        "coverImage",
+        "readingTime",
+      )
       .limit(LIMIT)
       .all(),
   );
@@ -88,15 +95,49 @@
         distilled from real projects and hard-won lessons.
       </p>
 
-      <div class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-5">
-        <BlogPostCard
-          v-for="(post, index) in posts"
-          :key="index"
-          :post="post"
-        />
-      </div>
-    </section>
+      <section class="rounded-sm border border-white/10 bg-white/5 p-4">
+        <template v-for="(post, idx) in posts" :key="idx">
+          <div
+            class="grid grid-cols-[120px_minmax(0,1fr)_auto] gap-6 text-white"
+          >
+            <time
+              :datetime="post.timestamps.publishedOn"
+              class="font-mono text-sm text-white/60"
+            >
+              {{
+                new Date(post.timestamps.publishedOn).toLocaleDateString(
+                  "en-GB",
+                  {
+                    month: "short",
+                    day: "numeric",
+                    year: "numeric",
+                  },
+                )
+              }}
+            </time>
 
+            <NuxtLink :to="post.path" class="group flex min-w-0 flex-col gap-2">
+              <h2 class="font-semibold group-hover:text-green-200">
+                {{ post.title }}
+              </h2>
+
+              <p class="max-w-2xl text-white/60">{{ post.description }}</p>
+            </NuxtLink>
+
+            <span class="font-mono text-sm text-white/60">
+              {{ post.readingTime }}
+              {{ post.readingTime === 1 ? "min" : "mins" }}
+            </span>
+
+            <Separator
+              v-if="posts !== undefined && idx !== posts.length - 1"
+              decorative
+              class="my-6 h-px w-full bg-white/10"
+            />
+          </div>
+        </template>
+      </section>
+    </section>
     <CTA />
   </article>
 </template>
