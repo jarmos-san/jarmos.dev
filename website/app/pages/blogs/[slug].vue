@@ -189,6 +189,17 @@
         />
       </section>
 
+      <!-- Affiliate link -->
+      <AffiliateLink
+        href="https://example.com/terraform-course"
+        title="Learn Terraform: From Beginner to Advanced"
+        :description="
+          'Learn how to provision, manage, and automate cloud infrastructure ' +
+          'using Terraform through practical, hands-on projects.'
+        "
+        cta-label="Explore the course"
+      />
+
       <!-- Comments section -->
       <section
         class="mt-8 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:p-12"
