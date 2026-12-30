@@ -76,6 +76,9 @@ const sitemap = defineSitemapSchema();
 // The publication status of the blog post
 const status = z.enum(["draft", "published"]).default("draft");
 
+// Calculate the reading time of a blogpost.
+const readingTime = z.number().optional();
+
 // The fields and schema defined for each individual blog post
 const schema = z.object({
   body,
@@ -83,6 +86,7 @@ const schema = z.object({
   description,
   navigation,
   path,
+  readingTime,
   seo,
   sitemap,
   status,

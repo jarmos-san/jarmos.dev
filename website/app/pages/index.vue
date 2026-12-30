@@ -35,11 +35,18 @@
     config.projects.slice(PROJECTS_INDICES.min, PROJECTS_INDICES.max),
   );
 
-  const LIMIT = 4;
+  const LIMIT = 3;
 
   const { data } = await useAsyncData("featured-posts", () =>
     queryCollection("content")
-      .select("path", "title", "timestamps", "description", "coverImage")
+      .select(
+        "path",
+        "title",
+        "timestamps",
+        "description",
+        "coverImage",
+        "readingTime",
+      )
       .limit(LIMIT)
       .all(),
   );
@@ -81,22 +88,15 @@
 
     <!-- Featured blogposts section -->
     <section class="mt-12 px-5 md:mt-16 md:px-16 lg:px-28 xl:px-56">
-      <h2 class="mb-2 text-3xl font-bold text-white">Featured Blogposts</h2>
+      <h2 class="mb-2 text-3xl font-bold text-white">Latest Blog</h2>
 
       <p class="mb-8 max-w-2xl text-base text-white/60">
         Thoughts on software engineering, open-source, and building products —
         distilled from real projects and hard-won lessons.
       </p>
 
-      <div class="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-5">
-        <BlogPostCard
-          v-for="(post, index) in posts"
-          :key="index"
-          :post="post"
-        />
-      </div>
+      <BlogPostList :posts="posts" />
     </section>
-
     <CTA />
   </article>
 </template>

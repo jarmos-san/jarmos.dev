@@ -65,12 +65,6 @@
     <section
       class="mb-6 rounded-2xl border border-white/10 bg-white/5 p-8 backdrop-blur-md md:p-12 lg:p-14"
     >
-      <span
-        class="mb-5 inline-block rounded-full border border-green-400/20 bg-green-400/10 px-3 py-1.5 text-xs font-semibold tracking-wider text-green-400"
-      >
-        {{ details.tagline.toLocaleUpperCase() }}
-      </span>
-
       <h1
         class="mb-4 bg-linear-to-r from-[#b0fbbc] to-[#82f9a1] bg-clip-text text-3xl leading-tight font-bold text-transparent [text-shadow:0_0_1rem_rgba(131,249,162,0.3)] md:text-4xl lg:text-5xl"
       >
@@ -85,14 +79,10 @@
     </section>
 
     <!-- List of drafts -->
-    <ul
-      v-if="posts != undefined && posts.length > 0"
-      class="grid grid-cols-1 gap-6 lg:grid-cols-2"
-    >
-      <li v-for="(post, index) in posts" :key="index">
-        <BlogPostCard :post="post" />
-      </li>
-    </ul>
+    <BlogPostList
+      v-if="posts !== undefined && posts.length > 0"
+      :posts="posts"
+    />
 
     <!-- Empty State -->
     <section
